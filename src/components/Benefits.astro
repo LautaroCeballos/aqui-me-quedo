@@ -1,0 +1,80 @@
+---
+---
+
+<section class="benefits section bg-light">
+  <div class="container">
+    <div class="section-title text-center fade-up">
+      <span class="badge">Nuestra Esencia</span>
+      <h2>Venís a descansar. Del resto nos ocupamos nosotros.</h2>
+      <div class="divider"></div>
+      <p>En Cabañas Aquí Me Quedo pensamos en cada detalle para que tu única preocupación sea disfrutar de la paz de Mina Clavero.</p>
+    </div>
+
+    <div class="benefits-grid fade-up">
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        </div>
+        <h3>Todo cerca, todo fácil</h3>
+        <p>A una cuadra del río y a pasos del centro. Olvidate del auto, del tráfico y de buscar estacionamiento. Caminás a todos lados.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        </div>
+        <h3>Como en casa desde el día uno</h3>
+        <p>Ambiente familiar, tranquilo y seguro. Te recibimos personalmente y te asesoramos en todo lo que necesites para tu viaje.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+        </div>
+        <h3>Limpieza impecable</h3>
+        <p>Nuestro mayor orgullo. Cabañas y espacios comunes profundamente higienizados y listos para que te relajes de verdad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.bg-light {
+  background-color: var(--bg-alt);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+}
+
+.benefit-card {
+  padding: 3rem 2rem;
+  background: var(--bg-main);
+  border: 1px solid var(--secondary-light);
+  border-radius: var(--radius-sm);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  text-align: center;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--secondary);
+}
+
+.benefit-icon {
+  margin-bottom: 2rem;
+  color: var(--primary);
+}
+
+.benefit-card h3 {
+  margin-bottom: 1.2rem;
+  font-size: 1.5rem;
+}
+
+.benefit-card p {
+  color: var(--text-muted);
+}
+</style>

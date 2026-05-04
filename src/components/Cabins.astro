@@ -1,0 +1,126 @@
+---
+const WA_LINK = "https://wa.me/5493544565770?text=Hola!%20Quisiera%20consultar%20disponibilidad%20en%20Caba%C3%B1as%20Aqui%20Me%20Quedo";
+---
+
+<section class="cabins section" id="cabanas">
+  <div class="container">
+    <div class="cabins-content">
+      <div class="cabins-text fade-up">
+        <span class="badge">Nuestras Unidades</span>
+        <h2>Interiores que invitan a quedarse.</h2>
+        <div class="divider" style="margin: 2rem 0;"></div>
+        
+        <p class="cabins-desc">
+          Unidades diseñadas con materiales nobles, donde la madera y la piedra dialogan para crear refugios íntimos y confortables.
+        </p>
+
+        <ul class="cabins-features">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <strong>Confort absoluto:</strong> Colchones premium y ropa de cama selecta.
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <strong>Ambientes diáfanos:</strong> Espacios amplios, luminosos e inmaculados.
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <strong>Independencia total:</strong> Cocina completa y parrilla privada.
+          </li>
+        </ul>
+
+        <div class="cabins-cta">
+          <a href={WA_LINK} target="_blank" rel="noopener" class="btn btn-primary">
+            Consultar Tarifas
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="cabins-gallery fade-up">
+        <div class="gallery-grid">
+          <div class="img-content img-main" style="background-image: url('https://images.unsplash.com/photo-1542718610-a1d656d1884c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');"></div>
+          <div class="img-content img-sub-1" style="background-image: url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+          <div class="img-content img-sub-2" style="background-image: url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cabins {
+  background: var(--bg-main);
+}
+
+.cabins-content {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.cabins-desc {
+  font-size: 1.15rem;
+  margin-bottom: 3rem;
+  color: var(--text-muted);
+}
+
+.cabins-features {
+  list-style: none;
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cabins-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  color: var(--text-muted);
+}
+
+.cabins-features svg {
+  width: 20px;
+  height: 20px;
+  color: var(--primary);
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.cabins-features strong {
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 280px 220px;
+  gap: 1rem;
+}
+
+.img-content {
+  border-radius: var(--radius-sm);
+  background-size: cover;
+  background-position: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.img-main {
+  grid-column: 1 / -1;
+  grid-row: 1 / 2;
+}
+
+@media (max-width: 992px) {
+  .cabins-content {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+
+  .gallery-grid {
+    grid-template-rows: 250px 200px;
+  }
+}
+</style>

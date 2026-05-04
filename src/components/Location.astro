@@ -1,0 +1,138 @@
+---
+---
+
+<section class="location section" id="ubicacion">
+  <div class="container">
+    <div class="location-wrapper">
+      <div class="location-content fade-up">
+        <span class="badge">Estratégicamente Situado</span>
+        <h2>Ubicación inmejorable.</h2>
+        <div class="divider" style="margin: 2rem 0;"></div>
+        
+        <p class="location-desc">
+          En el corazón de la tranquilidad, pero a un paso de todo. Cabañas Aquí Me Quedo goza de una ubicación privilegiada en Mina Clavero, permitiéndote prescindir del vehículo.
+        </p>
+
+        <ul class="location-distances">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <div class="dist-info">
+              <strong>A solo 1 cuadra del río</strong>
+              <span>Balneario Los Elefantes</span>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <div class="dist-info">
+              <strong>A pasos del centro urbano</strong>
+              <span>Comercios y gastronomía</span>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <div class="dist-info">
+              <strong>La Piedad 940</strong>
+              <span>Mina Clavero, Córdoba</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="location-map fade-up">
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3403.4981992015243!2d-65.0064567!3d-31.7296561!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95d2e3895e6f3b7d%3A0x6bba847c2c9d6aa8!2sMina%20Clavero%2C%20C%C3%B3rdoba!5e0!3m2!1ses!2sar!4v1700000000000!5m2!1ses!2sar" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.location {
+  background: var(--bg-main);
+  border-top: 1px solid var(--secondary-light);
+}
+
+.location-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.location-desc {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin-bottom: 3.5rem;
+}
+
+.location-distances {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.location-distances li {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.location-distances svg {
+  width: 28px;
+  height: 28px;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.dist-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.dist-info strong {
+  color: var(--text-main);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.dist-info span {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.map-container {
+  width: 100%;
+  height: 550px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  filter: grayscale(0.3) contrast(1.1); /* Elegance touch for map */
+  transition: var(--transition);
+}
+
+.map-container:hover {
+  filter: grayscale(0) contrast(1);
+}
+
+@media (max-width: 992px) {
+  .location-wrapper {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+  
+  .map-container {
+    height: 400px;
+  }
+}
+</style>

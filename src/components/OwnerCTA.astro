@@ -1,0 +1,135 @@
+---
+const WA_LINK = "https://wa.me/5493544565770?text=Hola!%20Quisiera%20consultar%20disponibilidad%20en%20Caba%C3%B1as%20Aqui%20Me%20Quedo";
+---
+
+<section class="owner-cta section">
+  <div class="container">
+    <div class="owner-box fade-up">
+      <div class="owner-content">
+        <span class="badge">Atención Exclusiva</span>
+        <h2>Hospitalidad con nombre propio.</h2>
+        
+        <p>
+          En Cabañas Aquí Me Quedo priorizamos la calidad humana. Soy Bibiana, y me encargo personalmente de que cada aspecto de tu estadía alcance los estándares que esperas.
+        </p>
+        <p>
+          Desde la preparación inmaculada de tu cabaña hasta el asesoramiento certero sobre la gastronomía local, estaré a tu disposición para garantizar unas vacaciones verdaderamente excepcionales.
+        </p>
+
+        <div class="cta-massive">
+          <h4>Asegura tu descanso</h4>
+          <p class="cta-sub">Agenda abierta para la próxima temporada. Disponibilidad limitada.</p>
+          
+          <a href={WA_LINK} target="_blank" rel="noopener" class="btn btn-primary big-cta">
+            Consultar Disponibilidad
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="owner-image">
+        <div class="owner-img" style="background-image: url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.owner-cta {
+  background: var(--bg-alt);
+  padding: 8rem 0;
+}
+
+.owner-box {
+  background: var(--bg-main);
+  border-radius: var(--radius-sm);
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--secondary-light);
+}
+
+.owner-content {
+  padding: 5rem 4rem 5rem 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.owner-content h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin-bottom: 2rem;
+  color: var(--text-main);
+}
+
+.owner-content p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.cta-massive {
+  margin-top: 3rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--secondary-light);
+}
+
+.cta-massive h4 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.cta-sub {
+  color: var(--primary) !important;
+  font-weight: 400;
+  font-size: 0.95rem !important;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 2rem !important;
+}
+
+.big-cta {
+  font-size: 1rem;
+  padding: 1.2rem 2.5rem;
+  width: 100%;
+}
+
+.owner-image {
+  height: 100%;
+  min-height: 500px;
+}
+
+.owner-img {
+  width: 100%;
+  height: 100%;
+  border-left: 1px solid var(--secondary-light);
+  background-size: cover;
+  background-position: center;
+}
+
+@media (max-width: 992px) {
+  .owner-box {
+    grid-template-columns: 1fr;
+  }
+  
+  .owner-image {
+    order: -1;
+    height: 450px;
+    min-height: auto;
+  }
+  
+  .owner-content {
+    padding: 4rem 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .owner-content {
+    padding: 3rem 1.5rem;
+  }
+  .big-cta {
+    padding: 1rem 1.5rem;
+  }
+}
+</style>
